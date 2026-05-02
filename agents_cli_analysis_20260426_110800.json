@@ -1,0 +1,111 @@
+{
+  "project_info": {
+    "name": "Google Agents CLI",
+    "url": "https://github.com/google/agents-cli",
+    "files_analyzed": 1,
+    "security_findings": 0,
+    "analysis_date": "2026-04-26T11:08:00.389847"
+  },
+  "skills_extracted": {
+    "agent_management": [
+      {
+        "file": "docs\\hooks\\skills_reference.py",
+        "description": "إدارة الوكلاء الذكيين في skills_reference.py",
+        "functions": [
+          "_clean_description",
+          "on_pre_build",
+          "_parse_frontmatter"
+        ]
+      }
+    ],
+    "cli_operations": [
+      {
+        "file": "docs\\hooks\\skills_reference.py",
+        "description": "عمليات سطر الأوامر في skills_reference.py",
+        "functions": [
+          "_clean_description",
+          "on_pre_build",
+          "_parse_frontmatter"
+        ]
+      }
+    ],
+    "ai_integration": [],
+    "security_features": [],
+    "automation_capabilities": [],
+    "data_processing": [],
+    "api_interactions": [
+      {
+        "file": "docs\\hooks\\skills_reference.py",
+        "description": "التفاعلات مع APIs في skills_reference.py",
+        "functions": [
+          "_clean_description",
+          "on_pre_build",
+          "_parse_frontmatter"
+        ]
+      }
+    ],
+    "configuration_management": [
+      {
+        "file": "docs\\hooks\\skills_reference.py",
+        "description": "إدارة الإعدادات في skills_reference.py",
+        "functions": [
+          "_clean_description",
+          "on_pre_build",
+          "_parse_frontmatter"
+        ]
+      }
+    ]
+  },
+  "main_features": {
+    "core_functionality": [],
+    "ai_capabilities": [
+      "قدرات ذكاء اصطناعي"
+    ],
+    "integration_points": [
+      "نقاط تكامل"
+    ],
+    "security_measures": [
+      "إجراءات أمان"
+    ],
+    "user_interface": [
+      "واجهة سطر أوامر"
+    ],
+    "data_handling": []
+  },
+  "project_structure": {
+    "docs": [],
+    "docs\\hooks": [
+      "skills_reference.py"
+    ],
+    "docs\\src": [],
+    "docs\\src\\assets": [],
+    "docs\\src\\assets\\logos": [],
+    "docs\\src\\cli": [],
+    "docs\\src\\guide": [],
+    "docs\\src\\guide\\observability": [],
+    "docs\\src\\javascripts": [],
+    "docs\\src\\reference": [],
+    "docs\\src\\stylesheets": [],
+    "skills": [],
+    "skills\\google-agents-cli-adk-code": [],
+    "skills\\google-agents-cli-adk-code\\references": [],
+    "skills\\google-agents-cli-deploy": [],
+    "skills\\google-agents-cli-deploy\\references": [],
+    "skills\\google-agents-cli-eval": [],
+    "skills\\google-agents-cli-eval\\references": [],
+    "skills\\google-agents-cli-observability": [],
+    "skills\\google-agents-cli-observability\\references": [],
+    "skills\\google-agents-cli-publish": [],
+    "skills\\google-agents-cli-scaffold": [],
+    "skills\\google-agents-cli-scaffold\\references": [],
+    "skills\\google-agents-cli-workflow": [],
+    "skills\\google-agents-cli-workflow\\references": []
+  },
+  "security_summary": {
+    "total_findings": 0,
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  }
+}

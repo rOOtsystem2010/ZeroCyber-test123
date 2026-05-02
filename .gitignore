@@ -1,0 +1,25 @@
+.aider*
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime logs and generated reports
+logs/
+*.log
+report.html
+report.txt
+flask_report.txt
+requests_report.html
+
+# OS/editor noise
+*.tmp
+*.bak
+New Text Document.txt

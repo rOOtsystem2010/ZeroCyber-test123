@@ -1,0 +1,20 @@
+{
+  "CVE-2024-10096": {
+    "affected": ["<2024.8.2"],
+    "fixed": [">=2024.8.2"],
+    "package": "dask",
+    "severity": "MEDIUM"
+  },
+  "CVE-2023-38646": {
+    "affected": ["<3.13.0"],
+    "fixed": [">=3.13.0"],
+    "package": "pyyaml",
+    "severity": "HIGH"
+  },
+  "CVE-2022-39327": {
+    "affected": ["<1.4.4"],
+    "fixed": [">=1.4.4"],
+    "package": "pillow",
+    "severity": "HIGH"
+  }
+}

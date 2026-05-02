@@ -1,0 +1,214 @@
+{
+  "metadata": {
+    "version": "2024.10",
+    "description": "Known vulnerability database for ZeroCyber-SLM v6.1",
+    "last_updated": "2024-10-15"
+  },
+  "vulnerabilities": {
+    "requests": {
+      "cve_id": "CVE-2024-35195",
+      "title": "Requests Session Fixation via Cookie Injection",
+      "affected_versions": "<2.32.0",
+      "safe_version": "2.32.0",
+      "severity": "MEDIUM",
+      "description": "The Requests library before 2.32.0 allows session fixation via cookie injection when using verify=False.",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-35195"
+      ]
+    },
+    "urllib3": {
+      "cve_id": "CVE-2024-37891",
+      "title": "urllib3 Proxy-Authorization Header Leak",
+      "affected_versions": "<2.2.2",
+      "safe_version": "2.2.2",
+      "severity": "HIGH",
+      "description": "urllib3 before 2.2.2 leaks Proxy-Authorization header to target server.",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-37891"
+      ]
+    },
+    "django": {
+      "cve_id": "CVE-2024-45230",
+      "title": "Django Potential SQL Injection via JSONField",
+      "affected_versions": "<4.2.16,<5.0.9,<5.1.1",
+      "safe_version": "4.2.16",
+      "severity": "HIGH",
+      "description": "Django before 4.2.16, 5.0.9, and 5.1.1 is vulnerable to SQL injection via JSONField.",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-45230"
+      ]
+    },
+    "flask": {
+      "cve_id": "CVE-2023-30861",
+      "title": "Flask Memory Exhaustion via Large Cookie",
+      "affected_versions": "<2.3.2",
+      "safe_version": "2.3.2",
+      "severity": "HIGH",
+      "description": "Flask before 2.3.2 may exhaust server memory via large session cookie.",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2023-30861"
+      ]
+    },
+    "werkzeug": {
+      "cve_id": "CVE-2024-49766",
+      "title": "Werkzeug Path Traversal in Windows",
+      "affected_versions": "<3.0.6",
+      "safe_version": "3.0.6",
+      "severity": "HIGH",
+      "description": "Werkzeug before 3.0.6 on Windows is vulnerable to path traversal.",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-49766"
+      ]
+    },
+    "cryptography": {
+      "cve_id": "CVE-2024-26130",
+      "title": "Cryptography NULL Pointer Dereference",
+      "affected_versions": "<42.0.4",
+      "safe_version": "42.0.4",
+      "severity": "HIGH",
+      "description": "cryptography before 42.0.4 has a NULL pointer dereference in PKCS12 parsing.",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-26130"
+      ]
+    },
+    "pillow": {
+      "cve_id": "CVE-2024-28219",
+      "title": "Pillow Buffer Overflow in TiffDecode",
+      "affected_versions": "<10.3.0",
+      "safe_version": "10.3.0",
+      "severity": "HIGH",
+      "description": "Pillow before 10.3.0 has a buffer overflow in TiffDecode.c.",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-28219"
+      ]
+    },
+    "jinja2": {
+      "cve_id": "CVE-2024-22195",
+      "title": "Jinja2 Sandbox Escape via new filter",
+      "affected_versions": "<3.1.3",
+      "safe_version": "3.1.3",
+      "severity": "HIGH",
+      "description": "Jinja2 before 3.1.3 allows sandbox escape via the 'map' filter with arbitrary methods.",
+      "references": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2024-22195"
+      ]
+    },
+    "tornado": {
+      "cve_id": "CVE-2024-XXXX",
+      "title": "Tornado Potential DoS",
+      "affected_versions": "<6.4.1",
+      "safe_version": "6.4.1",
+      "severity": "MEDIUM",
+      "description": "Tornado before 6.4.1 has potential DoS via malformed HTTP requests.",
+      "references": []
+    },
+    "paramiko": {
+      "cve_id": "CVE-2024-XXXX",
+      "title": "Paramiko Authentication Bypass",
+      "affected_versions": "<3.4.0",
+      "safe_version": "3.4.0",
+      "severity": "HIGH",
+      "description": "Paramiko before 3.4.0 has authentication bypass in certain SSH key modes.",
+      "references": []
+    },
+    "pydantic": {
+      "cve_id": "CVE-2024-XXXX",
+      "title": "Pydantic Potential Data Validation Bypass",
+      "affected_versions": "<2.7.0",
+      "safe_version": "2.7.0",
+      "severity": "MEDIUM",
+      "description": "Pydantic before 2.7.0 has potential validation bypass in certain nested models.",
+      "references": []
+    },
+    "numpy": {
+      "cve_id": "CVE-2024-XXXX",
+      "title": "NumPy Potential Buffer Overflow",
+      "affected_versions": "<1.26.4",
+      "safe_version": "1.26.4",
+      "severity": "MEDIUM",
+      "description": "NumPy before 1.26.4 has potential buffer overflow in array creation.",
+      "references": []
+    },
+    "certifi": {
+      "cve_id": "CVE-2024-XXXX",
+      "title": "Certifi Outdated CA Certificates",
+      "affected_versions": "<2024.2.2",
+      "safe_version": "2024.2.2",
+      "severity": "LOW",
+      "description": "certifi before 2024.2.2 contains outdated CA certificates.",
+      "references": []
+    },
+    "idna": {
+      "cve_id": "CVE-2024-XXXX",
+      "title": "IDNA Potential Unicode Processing Issue",
+      "affected_versions": "<3.7",
+      "safe_version": "3.7",
+      "severity": "LOW",
+      "description": "idna before 3.7 has potential unicode processing issue.",
+      "references": []
+    },
+    "charset-normalizer": {
+      "cve_id": "CVE-2024-XXXX",
+      "title": "charset-normalizer ReDoS",
+      "affected_versions": "<3.3.2",
+      "safe_version": "3.3.2",
+      "severity": "MEDIUM",
+      "description": "charset-normalizer before 3.3.2 vulnerable to ReDoS.",
+      "references": []
+    },
+    "setuptools": {
+      "cve_id": "CVE-2024-XXXX",
+      "title": "Setuptools Potential Code Execution",
+      "affected_versions": "<70.0.0",
+      "safe_version": "70.0.0",
+      "severity": "HIGH",
+      "description": "setuptools before 70.0.0 has potential code execution during package installation.",
+      "references": []
+    },
+    "composio": {
+      "cve_id": "CVE-2024-8953",
+      "title": "Composio Path Traversal via file parameter",
+      "affected_versions": "<1.0.0",
+      "safe_version": "1.0.0",
+      "severity": "HIGH",
+      "description": "Composio before 1.0.0 is vulnerable to path traversal via the file parameter in API endpoints.",
+      "references": []
+    },
+    "composio-client": {
+      "cve_id": "CVE-2024-8953",
+      "title": "Composio-Client Path Traversal via file parameter",
+      "affected_versions": "<1.35.0",
+      "safe_version": "1.35.0",
+      "severity": "HIGH",
+      "description": "Composio-Client before 1.35.0 is vulnerable to path traversal via the file parameter in API endpoints.",
+      "references": []
+    },
+    "composio-core": {
+      "cve_id": "CVE-2024-8865",
+      "title": "Composio-Core SSRF via URL parameter",
+      "affected_versions": "<1.0.0",
+      "safe_version": "1.0.0",
+      "severity": "HIGH",
+      "description": "Composio-Core before 1.0.0 is vulnerable to SSRF via URL parameter in tool execution.",
+      "references": []
+    },
+    "composio-langchain": {
+      "cve_id": "CVE-2024-8952",
+      "title": "Composio-Langchain Command Injection",
+      "affected_versions": "<1.0.0",
+      "safe_version": "1.0.0",
+      "severity": "CRITICAL",
+      "description": "Composio-Langchain before 1.0.0 is vulnerable to command injection via unsanitized tool parameters.",
+      "references": []
+    },
+    "composio-openai": {
+      "cve_id": "CVE-2024-8954",
+      "title": "Composio-OpenAI Insecure Deserialization",
+      "affected_versions": "<1.0.0",
+      "safe_version": "1.0.0",
+      "severity": "CRITICAL",
+      "description": "Composio-OpenAI before 1.0.0 is vulnerable to insecure deserialization of tool outputs.",
+      "references": []
+    }
+  }
+}

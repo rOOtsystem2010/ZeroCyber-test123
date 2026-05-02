@@ -1,0 +1,10 @@
+Potential eval() PoC payloads
+=============================
+
+__import__('os').system('echo POC_EVAL_TRIGGERED > poc_eval_marker.txt')
+
+Use only in a controlled local test environment.
+Prove:
+1. The attacker controls the input string.
+2. The string reaches eval()/exec().
+3. The marker file or command output confirms code execution.

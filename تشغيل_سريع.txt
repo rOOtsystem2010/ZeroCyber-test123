@@ -1,0 +1,12 @@
+🚀 طريقة التشغيل السريع - ZeroCyber-SLM v2.0
+
+1️⃣ افتح موجه الأوامر (CMD) في المجلد:
+   f:\ZeroCyber_Lab\ZeroCyber-HF-Space
+
+2️⃣ شغل الأمر:
+   python zerocyber_final.py
+
+3️⃣ افتح المتصفح على:
+   http://localhost:8081
+
+✅ انتهى!

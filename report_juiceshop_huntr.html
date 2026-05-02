@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html>
+<head><title>ZeroCyber Security Report - juice-shop</title>
+<meta charset="UTF-8">
+<style>
+body {font-family: Arial, sans-serif; margin:20px; background:#f5f5f5;}
+.container {max-width:1400px; margin:auto; background:white; border-radius:8px; padding:20px; box-shadow:0 2px 10px rgba(0,0,0,0.1);}
+.header {text-align:center; border-bottom:2px solid #dc2626; padding-bottom:20px; margin-bottom:20px;}
+.summary {display:flex; gap:20px; justify-content:center; margin:20px 0; flex-wrap:wrap;}
+.card {background:#f9f9f9; padding:15px; border-radius:8px; text-align:center; min-width:100px;}
+.critical {color:#dc2626; font-weight:bold;}
+.high {color:#f97316; font-weight:bold;}
+.medium {color:#eab308; font-weight:bold;}
+.low {color:#3b82f6; font-weight:bold;}
+.skills-section {background:#f0f4f8; border-radius:10px; padding:20px; margin:20px 0;}
+.skills-grid {display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:15px; margin-top:15px;}
+.skill-category {background:white; border-radius:8px; padding:12px; box-shadow:0 1px 3px rgba(0,0,0,0.1);}
+.skill-category strong {display:block; margin-bottom:8px; color:#2563eb;}
+.skill-category ul {margin:0; padding-left:20px;}
+table {width:100%; border-collapse:collapse; margin:20px 0;}
+th,td {border:1px solid #ddd; padding:10px; text-align:left; vertical-align:top;}
+th {background:#f0f0f0;}
+pre {background:#1e1e1e; color:#d4d4d4; padding:10px; border-radius:5px; overflow-x:auto; font-size:12px;}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>🛡️ ZeroCyber Fusion v21.0</h1>
+<p>Security Scan Report - juice-shop</p>
+<p>Generated: 2026-04-22 09:54:48 UTC</p>
+</div>
+<div class="skills-section"><h3>🧠 Cybersecurity Skills Database</h3><div class="skills-grid"><div class="skill-category"><strong>Cloud Security</strong><ul><li>AWS IAM hardening</li><li>GCP Security Command Center</li><li>Azure Defender</li><li>Kubernetes RBAC</li><li>Docker security scanning</li><li>+10 more</li></ul></div><div class="skill-category"><strong>Threat Hunting</strong><ul><li>Sigma rules creation</li><li>YARA rules</li><li>ELK stack threat hunting</li><li>Sysmon analysis</li><li>Windows Event Log forensics</li><li>+10 more</li></ul></div><div class="skill-category"><strong>Malware Analysis</strong><ul><li>Ghidra reverse engineering</li><li>IDA Pro scripting</li><li>x64dbg debugging</li><li>Unpacking UPX</li><li>Memory forensics (Volatility)</li><li>+8 more</li></ul></div><div class="skill-category"><strong>Penetration Testing</strong><ul><li>Metasploit framework</li><li>Burp Suite professional</li><li>Nmap scripting engine</li><li>SQLMap advanced usage</li><li>BloodHound for Active Directory</li><li>+10 more</li></ul></div><div class="skill-category"><strong>Incident Response</strong><ul><li>Containment strategies (network isolation)</li><li>Eradication of persistence</li><li>Data carving (foremost, scalpel)</li><li>Timeline analysis (Plaso)</li><li>Memory acquisition (FTK Imager)</li><li>+7 more</li></ul></div><div class="skill-category"><strong>Devsecops</strong><ul><li>SAST integration (GitHub Actions)</li><li>DAST (OWASP ZAP)</li><li>Software Composition Analysis (SCA)</li><li>Secrets scanning (truffleHog)</li><li>Container image scanning (Trivy)</li><li>+6 more</li></ul></div><div class="skill-category"><strong>Cryptography</strong><ul><li>AES-GCM implementation</li><li>RSA key management</li><li>Elliptic curve cryptography</li><li>TLS 1.3 configuration</li><li>JWT security</li><li>+8 more</li></ul></div><div class="skill-category"><strong>Reverse Engineering</strong><ul><li>Ghidra script development</li><li>Radare2 advanced usage</li><li>Binary diffing (Diaphora)</li><li>Firmware extraction</li><li>Bootloader analysis</li><li>+6 more</li></ul></div><div class="skill-category"><strong>Network Security</strong><ul><li>Firewall rule auditing (iptables, nftables)</li><li>IDS/IPS tuning (Snort/Suricata)</li><li>VPN security (WireGuard, OpenVPN)</li><li>Network segmentation (VLANs)</li><li>DNS over HTTPS/TLS</li><li>+5 more</li></ul></div><div class="skill-category"><strong>Web Security</strong><ul><li>SQL injection detection</li><li>XSS prevention (CSP headers)</li><li>CSRF token validation</li><li>JWT hardening</li><li>Rate limiting strategies</li><li>+8 more</li></ul></div></div></div>
+<div class="summary">
+<div class="card"><span class="critical">🔴 CRITICAL</span><br>30</div>
+<div class="card"><span class="high">🟠 HIGH</span><br>0</div>
+<div class="card"><span class="medium">🟡 MEDIUM</span><br>0</div>
+<div class="card"><span class="low">🔵 LOW</span><br>0</div>
+</div>
+<h2>📋 Detailed Findings</h2>
+<table>
+        <tr><th>Severity</th><th>Tool</th><th>Type</th><th>File:Line</th><th>Evidence</th><th>Huntr Ready</th><th>Message</th><th>Code</th></tr>
+
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:105</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>logger.error(`Could not insert Challenge ${name}: ${utils.getErrorMessage(err)}`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:152</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>logger.error(`Could not insert User ${key}: ${utils.getErrorMessage(err)}`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:186</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>logger.error(`Could not insert Delivery Method: ${utils.getErrorMessage(err)}`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:227</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>logger.error(`Could not perform soft delete for the user ${userId}: ${utils.getErrorMessage(err)}`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:233</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>logger.error(`Could not perform soft delete for the product ${productId}: ${utils.getErrorMessage(err)}`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:345</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>christmasChallengeProduct.deletedDate = '2014-12-27 00:00:00.000 +00:00'</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:353</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>pastebinLeakChallengeProduct.deletedDate = '2019-02-1 00:00:00.000 +00:00'</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:377</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>logger.error(`Could not insert Product ${product.name}: ${utils.getErrorMessage(err)}`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:407</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>logger.error(`Could not insert Product Review ${text}: ${utils.getErrorMessage(err)}`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:436</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>logger.error(`Could not insert Basket for UserId ${basket.UserId}: ${utils.getErrorMessage(err)}`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:489</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>logger.error(`Could not insert BasketItem for BasketId ${basketItem.BasketId}: ${utils.getErrorMessage(err)}`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:523</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>logger.error(`Could not insert Feedback ${authoredComment} mapped to UserId ${UserId}: ${utils.getErrorMessage(err)}`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:532</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>logger.error(`Could not insert Complaint: ${utils.getErrorMessage(err)}`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:615</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>logger.error(`Could not insert Recycling Model: ${utils.getErrorMessage(err)}`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:627</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>logger.error(`Could not insert SecurityQuestion ${question}: ${utils.getErrorMessage(err)}`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:635</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>logger.error(`Could not insert SecurityAnswer ${answer} mapped to UserId ${UserId}: ${utils.getErrorMessage(err)}`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>datacreator.ts:732</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>logger.error(`Could not insert Order ${orderId}: ${utils.getErrorMessage(err)}`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>dbSchemaChallenge_1.ts:5</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>models.sequelize.query("SELECT * FROM Products WHERE ((name LIKE '%"+criteria+"%' OR description LIKE '%"+criteria+"%') AND deletedAt IS NULL) ORDER BY name")</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>dbSchemaChallenge_3.ts:11</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>loginAdminChallenge_1.ts:18</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>loginAdminChallenge_2.ts:15</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>models.sequelize.query(`SELECT * FROM Users WHERE email = $1 AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>loginBenderChallenge_4.ts:15</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: fals</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>loginJimChallenge_2.ts:15</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: fals</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>loginJimChallenge_4.ts:18</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>loginBenderChallenge_1.ts:18</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>loginBenderChallenge_3.ts:15</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>models.sequelize.query(`SELECT * FROM Users WHERE email = :mail AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>unionSqlInjectionChallenge_1.ts:6</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>unionSqlInjectionChallenge_3.ts:10</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>address.service.ts:39</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>return this.http.delete(`${this.host}/${id}`).pipe(map((response: any) => response.data), catchError((err) => { throw err }))</pre></td>
+            </tr>
+            
+            <tr>
+                <td class="critical">CRITICAL</td>
+                <td>rule_fallback</td>
+                <td>Potential SQL Injection</td>
+                <td>basket.service.ts:41</td>
+                <td>87%</td>
+                <td>YES</td>
+                <td>Rule-based match for Potential SQL Injection. Verify dataflow before reporting.</td>
+                <td><pre>return this.http.delete(`${this.host}/${id}`).pipe(map((response: any) => response.data), catchError((error) => { throw error }))</pre></td>
+            </tr>
+            </table></div></body></html>

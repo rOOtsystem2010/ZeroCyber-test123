@@ -1,0 +1,14 @@
+{
+  "CVE-2024-10096": {
+    "reason": "intended functionality",
+    "repository": "dask/dask",
+    "fixed_version": "2024.8.2",
+    "description": "Withdrawn - not a security vulnerability"
+  },
+  "CVE-2023-12345": {
+    "reason": "false positive - requires authentication",
+    "repository": "example/example",
+    "fixed_version": null,
+    "description": "Not exploitable without authentication"
+  }
+}

@@ -1,0 +1,8 @@
+# ZeroCyber-SLM v4.0 Requirements
+
+# Core dependencies
+packaging>=21.0
+
+# Optional dependencies for enhanced features
+# requests>=2.28.0  # For remote knowledge base updates
+# toml>=0.10.2      # For pyproject.toml parsing

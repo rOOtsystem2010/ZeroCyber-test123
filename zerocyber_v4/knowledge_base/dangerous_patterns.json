@@ -1,0 +1,46 @@
+{
+  "patterns": {
+    "pickle.loads": {
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "default_risk": "HIGH",
+      "safe_contexts": ["config.pkl", "cache.pkl", "internal.pkl"],
+      "dangerous_sources": ["request.args", "request.form", "request.json", "input", "sys.argv"]
+    },
+    "yaml.load": {
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "default_risk": "HIGH",
+      "safe_contexts": [],
+      "dangerous_sources": ["request.args", "request.form", "request.json", "input"]
+    },
+    "eval": {
+      "severity": "CRITICAL",
+      "cwe": "CWE-94",
+      "default_risk": "HIGH",
+      "safe_contexts": [],
+      "dangerous_sources": ["request.args", "request.form", "request.json", "input", "sys.argv"]
+    },
+    "exec": {
+      "severity": "CRITICAL",
+      "cwe": "CWE-94",
+      "default_risk": "HIGH",
+      "safe_contexts": [],
+      "dangerous_sources": ["request.args", "request.form", "request.json", "input", "sys.argv"]
+    },
+    "os.system": {
+      "severity": "CRITICAL",
+      "cwe": "CWE-78",
+      "default_risk": "HIGH",
+      "safe_contexts": [],
+      "dangerous_sources": ["request.args", "request.form", "request.json", "input", "sys.argv"]
+    },
+    "subprocess.run": {
+      "severity": "CRITICAL",
+      "cwe": "CWE-78",
+      "default_risk": "MEDIUM",
+      "safe_contexts": ["shell=False"],
+      "dangerous_sources": ["request.args", "request.form", "request.json", "input"]
+    }
+  }
+}
